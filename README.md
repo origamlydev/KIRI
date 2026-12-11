@@ -14,10 +14,10 @@
 
 <br />
 
-[![GitHub stars](https://img.shields.io/github/stars/origamly/kiri?style=social)](https://github.com/origamly/kiri/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/origamly/kiri?style=social)](https://github.com/origamly/kiri/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/origamly/kiri?style=flat-square&color=be123c)](https://github.com/origamly/kiri/issues)
-[![GitHub last commit](https://img.shields.io/github/last-commit/origamly/kiri?style=flat-square&color=1d4ed8)](https://github.com/origamly/kiri/commits)
+[![GitHub stars](https://img.shields.io/github/stars/origamlydev/kiri?style=social)](https://github.com/origamly/kiri/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/origamlydev/kiri?style=social)](https://github.com/origamly/kiri/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/origamlydev/kiri?style=flat-square&color=be123c)](https://github.com/origamly/kiri/issues)
+[![GitHub last commit](https://img.shields.io/github/last-commit/origamly/kiri?style=flat-square&color=1d4ed8)](https://github.com/origamlydev/kiri/commits)
 
 </div>
 
