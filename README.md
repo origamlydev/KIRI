@@ -3,7 +3,7 @@
   
 # KIRI
 
-**Minimalist, Offline-First Notepad with SHA-256 Integrity Sealing**  
+**Distraction Free Notepad with SHA-256 Integrity Offline Locks**  
 *Part of the Official Origamly Developer Kit*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-E11D48?style=flat-square)](LICENSE)
