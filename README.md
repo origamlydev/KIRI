@@ -1,6 +1,5 @@
 <div align="center">
 <img src="asset/logo.png" alt="KIRI Logo" width="128" height="128" />
-
   
 # KIRI
 
