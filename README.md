@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/logo.png" alt="KIRI Logo" width="128" height="128" />
+<img src="asset/logo.png" alt="KIRI Logo" width="128" height="128" />
 # KIRI
 
 **Minimalist, Offline-First Notepad with SHA-256 Integrity Sealing**  
